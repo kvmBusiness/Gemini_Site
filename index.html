@@ -1729,12 +1729,21 @@
 
 <script>
   (function () {
-    const FORMSPREE_URL = "https://formspree.io/f/SEU_FORM_ID";
+    const FORMSPREE_ENDPOINT = "https://formspree.io/f/xkjradpz";
     const form = document.getElementById("quote-form");
     const submitBtn = document.getElementById("quote-submit-btn");
-    const statusEl = document.getElementById("quote-form-status");
 
-    if (!form || !submitBtn || !statusEl) return;
+    if (!form || !submitBtn) return;
+
+    // Create a status element right below the submit button if one doesn't exist yet
+    let statusEl = document.getElementById("quote-form-status");
+    if (!statusEl) {
+      statusEl = document.createElement("p");
+      statusEl.id = "quote-form-status";
+      statusEl.setAttribute("role", "status");
+      statusEl.className = "mt-3 text-sm font-medium hidden";
+      submitBtn.insertAdjacentElement("afterend", statusEl);
+    }
 
     form.addEventListener("submit", async function (event) {
       event.preventDefault();
@@ -1749,11 +1758,16 @@
         const formData = new FormData(form);
 
         if (!formData.has("_subject")) {
-          const clientName = formData.get("Name") || formData.get("name") || formData.get("fullName") || "Website Visitor";
+          const clientName =
+            formData.get("Name") ||
+            formData.get("name") ||
+            formData.get("Full Name") ||
+            formData.get("fullName") ||
+            "Website Visitor";
           formData.append("_subject", `New Quote Request from ${clientName} — KVM Business`);
         }
 
-        const response = await fetch(FORMSPREE_URL, {
+        const response = await fetch(FORMSPREE_ENDPOINT, {
           method: "POST",
           body: formData,
           headers: {
@@ -1763,18 +1777,18 @@
 
         if (response.ok) {
           form.reset();
-          statusEl.textContent = "Thank you! Your quote request has been sent to info@kvmbusiness.com.";
+          statusEl.textContent = "Thank you! Your quote request has been sent.";
           statusEl.className = "mt-3 text-sm font-semibold text-emerald-500";
         } else {
           const data = await response.json().catch(() => ({}));
-          const errorText =
+          const errorMessage =
             data && Array.isArray(data.errors) && data.errors.length > 0
               ? data.errors.map((err) => err.message).join(", ")
-              : "Could not send your request. Please try again or email info@kvmbusiness.com.";
-          statusEl.textContent = errorText;
+              : "Could not send your request. Please try again or contact info@kvmbusiness.com.";
+          statusEl.textContent = errorMessage;
           statusEl.className = "mt-3 text-sm font-semibold text-red-500";
         }
-      } catch (error) {
+      } catch (err) {
         statusEl.textContent = "Connection error while sending. Please try again or contact info@kvmbusiness.com.";
         statusEl.className = "mt-3 text-sm font-semibold text-red-500";
       } finally {
@@ -1788,7 +1802,6 @@
     });
   })();
 </script>
-
     <!-- =================================================================== -->
     <!-- VIEW 8: CONTACT PAGE -->
     <!-- =================================================================== -->
@@ -1813,7 +1826,7 @@
               <div>
                 <h3 class="font-bold text-kvm-black">Phone</h3>
                 <p class="text-xs text-gray-500 mb-1">Direct line for enquiries & scheduling</p>
-                <a href="tel:+353833649106" class="text-base font-extrabold text-kvm-black hover:text-kvm-orange">+353 (0)1 000 0000</a>
+                <a href="tel:+353833649106" class="text-base font-extrabold text-kvm-black hover:text-kvm-orange">+353 83 364 9106</a>
               </div>
             </div>
 
