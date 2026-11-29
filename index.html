@@ -216,7 +216,7 @@
                 <span>Get a Free Quote</span>
                 <i data-lucide="arrow-right" class="w-5 h-5"></i>
               </button>
-              <a href="tel:+35310000000" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white font-display font-bold text-base px-8 py-4 rounded-xl transition flex items-center justify-center gap-2">
+              <a href="tel:+353833649106" class="bg-white/10 hover:bg-white/20 border border-white/25 text-white font-display font-bold text-base px-8 py-4 rounded-xl transition flex items-center justify-center gap-2">
                 <i data-lucide="phone-call" class="w-5 h-5 text-kvm-yellow"></i>
                 <span>Call Now</span>
               </a>
@@ -1721,67 +1721,34 @@
     </section>
 
       
-    <script>
+<button type="submit" id="quote-submit-btn" class="w-full bg-kvm-yellow hover:bg-kvm-yellowHover text-kvm-black font-display font-extrabold text-base py-4 rounded-xl shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2">
+  <span>Submit Quote Request</span>
+  <i data-lucide="send" class="w-5 h-5"></i>
+</button>
+
+<script>
   (function () {
-    const FORMSPREE_ENDPOINT = "https://formspree.io/f/YOUR_FORMSPREE_ID";
     const form = document.getElementById("quote-form");
-    const submitBtn = document.getElementById("quote-submit-btn");
-    const statusEl = document.getElementById("quote-form-status");
+    if (!form) return;
 
-    if (!form || !submitBtn || !statusEl) return;
-
-    form.addEventListener("submit", async function (event) {
+    form.addEventListener("submit", function (event) {
       event.preventDefault();
+      const data = new FormData(form);
+      const entries = [];
 
-      const originalHtml = submitBtn.innerHTML;
-      submitBtn.disabled = true;
-      submitBtn.classList.add("opacity-70", "cursor-not-allowed");
-      submitBtn.innerHTML = '<span>Sending Request...</span>';
-      statusEl.classList.add("hidden");
-
-      try {
-        const formData = new FormData(form);
-
-        // Include a clear subject line for info@kvmbusiness.com
-        if (!formData.has("_subject")) {
-          const customerName = formData.get("name") || formData.get("fullName") || "Website Visitor";
-          formData.append("_subject", `New Quote Request from ${customerName} — KVM Business`);
-        }
-
-        const response = await fetch(FORMSPREE_ENDPOINT, {
-          method: "POST",
-          body: formData,
-          headers: {
-            Accept: "application/json",
-          },
-        });
-
-        if (response.ok) {
-          form.reset();
-          statusEl.textContent = "Thank you. Your quote request has been sent to info@kvmbusiness.com.";
-          statusEl.className = "mt-3 text-sm font-semibold text-emerald-600";
-        } else {
-          const data = await response.json().catch(() => ({}));
-          const errorMessage =
-            data && Array.isArray(data.errors) && data.errors.length > 0
-              ? data.errors.map((e) => e.message).join(", ")
-              : "Could not send your request. Please email info@kvmbusiness.com directly.";
-          statusEl.textContent = errorMessage;
-          statusEl.className = "mt-3 text-sm font-semibold text-red-600";
-        }
-      } catch (err) {
-        statusEl.textContent = "Network error while sending. Please try again or email info@kvmbusiness.com.";
-        statusEl.className = "mt-3 text-sm font-semibold text-red-600";
-      } finally {
-        submitBtn.disabled = false;
-        submitBtn.classList.remove("opacity-70", "cursor-not-allowed");
-        submitBtn.innerHTML = originalHtml;
-        if (window.lucide && typeof window.lucide.createIcons === "function") {
-          window.lucide.createIcons();
+      for (const [key, value] of data.entries()) {
+        const displayVal = value instanceof File ? value.name : String(value).trim();
+        if (displayVal) {
+          entries.push(`${key}: ${displayVal}`);
         }
       }
+
+      const subject = encodeURIComponent("Quote Request — KVM Business");
+      const body = encodeURIComponent(entries.join("\n"));
+      window.location.href = `mailto:info@kvmbusiness.com?subject=${subject}&body=${body}`;
     });
   })();
+  
 </script>
 
     <!-- =================================================================== -->
@@ -1808,7 +1775,7 @@
               <div>
                 <h3 class="font-bold text-kvm-black">Phone</h3>
                 <p class="text-xs text-gray-500 mb-1">Direct line for enquiries & scheduling</p>
-                <a href="tel:+35310000000" class="text-base font-extrabold text-kvm-black hover:text-kvm-orange">+353 (0)1 000 0000</a>
+                <a href="tel:+353833649106" class="text-base font-extrabold text-kvm-black hover:text-kvm-orange">+353 (0)1 000 0000</a>
               </div>
             </div>
 
@@ -1817,7 +1784,7 @@
               <div>
                 <h3 class="font-bold text-kvm-black">WhatsApp Business</h3>
                 <p class="text-xs text-gray-500 mb-1">Send photos & quick job questions directly</p>
-                <a href="https://wa.me/35310000000" target="_blank" rel="noopener noreferrer" class="text-base font-extrabold text-green-700 hover:underline">Chat on WhatsApp &rarr;</a>
+                <a href="https://wa.me/353833649106" target="_blank" rel="noopener noreferrer" class="text-base font-extrabold text-green-700 hover:underline">Chat on WhatsApp &rarr;</a>
               </div>
             </div>
 
@@ -1951,7 +1918,7 @@
         <div>
           <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Contact</h4>
           <ul class="space-y-2.5 text-sm">
-            <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-kvm-yellow"></i> <a href="tel:+35310000000" class="hover:text-white">+353 (0)1 000 0000</a></li>
+            <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-kvm-yellow"></i> <a href="tel:+353833649106" class="hover:text-white">+353 (0)1 000 0000</a></li>
             <li class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-kvm-yellow"></i> <a href="mailto:info@kvmbusiness.com" class="hover:text-white">info@kvmbusiness.com</a></li>
             <li class="flex items-center gap-2"><i data-lucide="globe" class="w-4 h-4 text-kvm-yellow"></i> <span>kvmbusiness.com</span></li>
           </ul>
@@ -1974,11 +1941,11 @@
   <!-- FLOATING MOBILE ACTION BAR (Call Now + WhatsApp + Free Quote) -->
   <!-- ===================================================================== -->
   <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-kvm-black/95 backdrop-blur-md border-t border-neutral-800 px-3 py-2.5 grid grid-cols-3 gap-2 shadow-2xl">
-    <a href="tel:+35310000000" class="flex items-center justify-center gap-1.5 bg-neutral-800 text-white font-bold text-xs py-2.5 rounded-xl">
+    <a href="tel:+353833649106" class="flex items-center justify-center gap-1.5 bg-neutral-800 text-white font-bold text-xs py-2.5 rounded-xl">
       <i data-lucide="phone" class="w-4 h-4 text-kvm-yellow"></i>
       <span>Call Now</span>
     </a>
-    <a href="https://wa.me/35310000000" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 bg-green-600 text-white font-bold text-xs py-2.5 rounded-xl">
+    <a href="https://wa.me/353833649106" target="_blank" rel="noopener noreferrer" class="flex items-center justify-center gap-1.5 bg-green-600 text-white font-bold text-xs py-2.5 rounded-xl">
       <i data-lucide="message-circle" class="w-4 h-4"></i>
       <span>WhatsApp</span>
     </a>
