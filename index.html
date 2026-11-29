@@ -5,15 +5,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>KVM Business | Residential & Commercial Property Maintenance Ireland</title>
   <meta name="description" content="Reliable property maintenance and handyman services across Dublin, Wicklow, Meath, and Kildare. Practical solutions, professional workmanship, and transparent quotes." />
-  
+
   <!-- Google Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-  
+
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
-  
+
   <!-- Lucide Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
 
@@ -54,7 +54,7 @@
     }
     .hero-bg {
       background-image: linear-gradient(to right, rgba(10, 10, 10, 0.94) 0%, rgba(10, 10, 10, 0.82) 55%, rgba(10, 10, 10, 0.65) 100%),
-                        url(background.jpg);
+                        url('background.jpg');
       background-size: cover;
       background-position: center;
     }
@@ -65,7 +65,6 @@
       from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    /* Custom scrollbar */
     ::-webkit-scrollbar {
       width: 8px;
     }
@@ -103,7 +102,7 @@
         </a>
         <a href="tel:+353833649106" class="hover:text-kvm-yellow transition flex items-center gap-1.5 font-semibold text-white">
           <i data-lucide="phone" class="w-3.5 h-3.5 text-kvm-yellow"></i>
-          +353 833649106
+          +353 83 364 9106
         </a>
       </div>
     </div>
@@ -113,20 +112,15 @@
   <header class="sticky top-0 z-50 bg-kvm-black/95 backdrop-blur-md border-b border-neutral-800 shadow-lg">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex justify-between items-center h-20">
-        
+
         <!-- CLICKABLE BRAND LOGO (Returns to Home) -->
         <button onclick="navigateTo('home')" class="flex items-center gap-3 text-left group focus:outline-none" aria-label="KVM Business Home">
-          <!-- Custom SVG Stylized "Kvm" Swoosh Logo -->
           <div class="flex flex-col">
             <div class="flex items-center">
               <svg class="h-10 sm:h-11 w-auto" viewBox="0 0 210 68" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <!-- Stylized Bold Italic K with Swoosh -->
                 <path d="M18 12H33L26 36L48 14C56 8 68 5 82 5C71 9 61 14 52 22L36 36L52 56H35L23 40L19 56H5L18 12Z" fill="#FFC700"/>
-                <!-- Dynamic Swoosh Arc over Kvm -->
                 <path d="M29 29C45 14 68 6 95 6C77 10 59 17 44 29H29Z" fill="#F97316"/>
-                <!-- Bold Italic v -->
                 <path d="M62 24H76L81 44L95 24H109L86 56H72L62 24Z" fill="#FFC700"/>
-                <!-- Bold Italic m -->
                 <path d="M113 24H126L124 29C128 25 133 23 139 23C145 23 149 25 151 30C156 25 161 23 168 23C177 23 182 28 180 38L176 56H162L166 39C167 35 165 33 161 33C157 33 153 35 152 40L148 56H134L138 39C139 35 137 33 133 33C129 33 125 35 124 40L120 56H106L113 24Z" fill="#FFC700"/>
               </svg>
             </div>
@@ -138,7 +132,7 @@
 
         <!-- DESKTOP NAVIGATION -->
         <nav class="hidden xl:flex items-center space-x-1">
-          <button onclick="navigateTo('home')" data-nav="home" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-white hover:text-kvm-yellow transition">Home</button>
+          <button onclick="navigateTo('home')" data-nav="home" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-kvm-yellow font-bold hover:text-kvm-yellow transition">Home</button>
           <button onclick="navigateTo('about')" data-nav="about" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-kvm-yellow transition">About</button>
           <button onclick="navigateTo('services')" data-nav="services" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-kvm-yellow transition">Services</button>
           <button onclick="navigateTo('residential')" data-nav="residential" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-kvm-yellow transition">Residential</button>
@@ -147,7 +141,7 @@
           <button onclick="navigateTo('contact')" data-nav="contact" class="nav-link px-3 py-2 rounded-lg text-sm font-medium text-gray-300 hover:text-kvm-yellow transition">Contact</button>
         </nav>
 
-        <!-- DESKTOP CTA BUTTONS -->
+        <!-- DESKTOP CTA BUTTON -->
         <div class="hidden sm:flex items-center gap-3">
           <button onclick="navigateTo('quote')" class="bg-kvm-yellow hover:bg-kvm-yellowHover text-kvm-black font-display font-bold text-sm px-5 py-2.5 rounded-lg shadow-md hover:shadow-lg transition transform active:scale-95 flex items-center gap-2">
             <span>Get a Free Quote</span>
@@ -193,7 +187,7 @@
     <!-- VIEW 1: HOME PAGE -->
     <!-- =================================================================== -->
     <section id="view-home" class="view-section">
-      
+
       <!-- SECTION 1: HERO -->
       <div class="hero-bg relative text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
@@ -202,15 +196,15 @@
               <i data-lucide="shield-check" class="w-4 h-4"></i>
               <span>Property Maintenance Company • Dublin, Wicklow, Meath & Kildare</span>
             </div>
-            
+
             <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-[1.12] mb-6">
               Reliable Property Maintenance Across <span class="text-kvm-yellow">Dublin & Surrounding Counties</span>
             </h1>
-            
+
             <p class="text-base sm:text-xl text-gray-200 leading-relaxed mb-8 max-w-2xl">
               Professional residential and commercial maintenance solutions across Dublin, Wicklow, Meath and Kildare. Practical solutions, professional workmanship and dependable service.
             </p>
-            
+
             <div class="flex flex-col sm:flex-row gap-4">
               <button onclick="navigateTo('quote')" class="bg-kvm-yellow hover:bg-kvm-yellowHover text-kvm-black font-display font-bold text-base px-8 py-4 rounded-xl shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2">
                 <span>Get a Free Quote</span>
@@ -230,11 +224,11 @@
         </div>
       </div>
 
-      <!-- SECTION 2: TRUST STRIP (4 Verified Pillars) -->
+      <!-- SECTION 2: TRUST STRIP -->
       <div class="bg-kvm-dark border-y border-neutral-800 text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            
+
             <div class="flex items-start gap-3.5 p-3 rounded-xl bg-white/[0.03] border border-white/5">
               <div class="p-2.5 rounded-lg bg-kvm-yellow/15 text-kvm-yellow shrink-0">
                 <i data-lucide="star" class="w-6 h-6 fill-kvm-yellow"></i>
@@ -293,7 +287,6 @@
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            <!-- Card 1 -->
             <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm hover:shadow-xl hover:border-kvm-yellow transition flex flex-col justify-between group">
               <div>
                 <div class="w-12 h-12 rounded-xl bg-kvm-black text-kvm-yellow flex items-center justify-center mb-5 group-hover:bg-kvm-yellow group-hover:text-kvm-black transition">
@@ -310,7 +303,6 @@
               </button>
             </div>
 
-            <!-- Card 2 -->
             <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm hover:shadow-xl hover:border-kvm-yellow transition flex flex-col justify-between group">
               <div>
                 <div class="w-12 h-12 rounded-xl bg-kvm-black text-kvm-yellow flex items-center justify-center mb-5 group-hover:bg-kvm-yellow group-hover:text-kvm-black transition">
@@ -327,7 +319,6 @@
               </button>
             </div>
 
-            <!-- Card 3 -->
             <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm hover:shadow-xl hover:border-kvm-yellow transition flex flex-col justify-between group">
               <div>
                 <div class="w-12 h-12 rounded-xl bg-kvm-black text-kvm-yellow flex items-center justify-center mb-5 group-hover:bg-kvm-yellow group-hover:text-kvm-black transition">
@@ -344,7 +335,6 @@
               </button>
             </div>
 
-            <!-- Card 4 -->
             <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm hover:shadow-xl hover:border-kvm-yellow transition flex flex-col justify-between group">
               <div>
                 <div class="w-12 h-12 rounded-xl bg-kvm-black text-kvm-yellow flex items-center justify-center mb-5 group-hover:bg-kvm-yellow group-hover:text-kvm-black transition">
@@ -361,7 +351,6 @@
               </button>
             </div>
 
-            <!-- Card 5 -->
             <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm hover:shadow-xl hover:border-kvm-yellow transition flex flex-col justify-between group">
               <div>
                 <div class="w-12 h-12 rounded-xl bg-kvm-black text-kvm-yellow flex items-center justify-center mb-5 group-hover:bg-kvm-yellow group-hover:text-kvm-black transition">
@@ -378,7 +367,6 @@
               </button>
             </div>
 
-            <!-- Card 6 -->
             <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm hover:shadow-xl hover:border-kvm-yellow transition flex flex-col justify-between group">
               <div>
                 <div class="w-12 h-12 rounded-xl bg-kvm-black text-kvm-yellow flex items-center justify-center mb-5 group-hover:bg-kvm-yellow group-hover:text-kvm-black transition">
@@ -395,7 +383,6 @@
               </button>
             </div>
 
-            <!-- Card 7 -->
             <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm hover:shadow-xl hover:border-kvm-yellow transition flex flex-col justify-between group">
               <div>
                 <div class="w-12 h-12 rounded-xl bg-kvm-black text-kvm-yellow flex items-center justify-center mb-5 group-hover:bg-kvm-yellow group-hover:text-kvm-black transition">
@@ -412,7 +399,6 @@
               </button>
             </div>
 
-            <!-- Card 8 -->
             <div class="bg-white rounded-2xl p-6 border border-gray-200 shadow-sm hover:shadow-xl hover:border-kvm-yellow transition flex flex-col justify-between group">
               <div>
                 <div class="w-12 h-12 rounded-xl bg-kvm-orange text-white flex items-center justify-center mb-5 group-hover:bg-kvm-black group-hover:text-kvm-yellow transition">
@@ -439,7 +425,7 @@
         </div>
       </div>
 
-      <!-- SECTION 4: HOW IT WORKS (5 Steps) -->
+      <!-- SECTION 4: HOW IT WORKS -->
       <div class="py-20 bg-kvm-black text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="text-center max-w-2xl mx-auto mb-16">
@@ -449,31 +435,31 @@
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
-            <div class="relative bg-kvm-card border border-neutral-800 rounded-2xl p-6">
+            <div class="bg-kvm-card border border-neutral-800 rounded-2xl p-6">
               <div class="w-10 h-10 rounded-full bg-kvm-yellow text-kvm-black font-extrabold flex items-center justify-center mb-4">1</div>
               <h3 class="font-bold text-lg mb-2">Request a Quote</h3>
               <p class="text-sm text-gray-400">Tell us about your property issue and upload photos online in under two minutes.</p>
             </div>
 
-            <div class="relative bg-kvm-card border border-neutral-800 rounded-2xl p-6">
+            <div class="bg-kvm-card border border-neutral-800 rounded-2xl p-6">
               <div class="w-10 h-10 rounded-full bg-kvm-yellow text-kvm-black font-extrabold flex items-center justify-center mb-4">2</div>
               <h3 class="font-bold text-lg mb-2">Receive a Response</h3>
               <p class="text-sm text-gray-400">We review your details and provide a clear, transparent quote (target within 45 mins).</p>
             </div>
 
-            <div class="relative bg-kvm-card border border-neutral-800 rounded-2xl p-6">
+            <div class="bg-kvm-card border border-neutral-800 rounded-2xl p-6">
               <div class="w-10 h-10 rounded-full bg-kvm-yellow text-kvm-black font-extrabold flex items-center justify-center mb-4">3</div>
               <h3 class="font-bold text-lg mb-2">Schedule Your Service</h3>
               <p class="text-sm text-gray-400">Choose a convenient date and time slot that works for your home, tenant, or business.</p>
             </div>
 
-            <div class="relative bg-kvm-card border border-neutral-800 rounded-2xl p-6">
+            <div class="bg-kvm-card border border-neutral-800 rounded-2xl p-6">
               <div class="w-10 h-10 rounded-full bg-kvm-yellow text-kvm-black font-extrabold flex items-center justify-center mb-4">4</div>
               <h3 class="font-bold text-lg mb-2">Professional Completion</h3>
               <p class="text-sm text-gray-400">Our uniformed specialist completes the work neatly, safely, and to high standards.</p>
             </div>
 
-            <div class="relative bg-kvm-card border border-neutral-800 rounded-2xl p-6">
+            <div class="bg-kvm-card border border-neutral-800 rounded-2xl p-6">
               <div class="w-10 h-10 rounded-full bg-kvm-orange text-white font-extrabold flex items-center justify-center mb-4">5</div>
               <h3 class="font-bold text-lg mb-2">Follow-Up & Guarantee</h3>
               <p class="text-sm text-gray-400">Final inspection, clean workspace, and workmanship guarantee where applicable.</p>
@@ -491,17 +477,15 @@
               <h2 class="text-3xl sm:text-4xl font-extrabold text-kvm-black mt-2">Before & After Transformations</h2>
               <p class="text-gray-600 mt-2 max-w-xl">Real property improvements delivered for homeowners, landlords, and businesses across Dublin & surrounding counties.</p>
             </div>
-            <!-- Filter Pills -->
             <div class="flex flex-wrap gap-2" id="gallery-filters">
-              <button onclick="filterGallery('all')" class="gallery-filter-btn active bg-kvm-black text-kvm-yellow px-4 py-2 rounded-lg text-xs font-bold transition">All Projects</button>
-              <button onclick="filterGallery('painting')" class="gallery-filter-btn bg-gray-100 text-gray-700 hover:bg-gray-200 px-4 py-2 rounded-lg text-xs font-bold transition">Painting & Panelling</button>
-              <button onclick="filterGallery('repairs')" class="gallery-filter-btn bg-gray-100 text-gray-700 hover:bg-gray-200 px-4 py-2 rounded-lg text-xs font-bold transition">Doors & Repairs</button>
-              <button onclick="filterGallery('commercial')" class="gallery-filter-btn bg-gray-100 text-gray-700 hover:bg-gray-200 px-4 py-2 rounded-lg text-xs font-bold transition">Commercial</button>
+              <button onclick="filterGallery('all', event)" class="gallery-filter-btn active bg-kvm-black text-kvm-yellow px-4 py-2 rounded-lg text-xs font-bold transition">All Projects</button>
+              <button onclick="filterGallery('painting', event)" class="gallery-filter-btn bg-gray-100 text-gray-700 hover:bg-gray-200 px-4 py-2 rounded-lg text-xs font-bold transition">Painting & Panelling</button>
+              <button onclick="filterGallery('repairs', event)" class="gallery-filter-btn bg-gray-100 text-gray-700 hover:bg-gray-200 px-4 py-2 rounded-lg text-xs font-bold transition">Doors & Repairs</button>
+              <button onclick="filterGallery('commercial', event)" class="gallery-filter-btn bg-gray-100 text-gray-700 hover:bg-gray-200 px-4 py-2 rounded-lg text-xs font-bold transition">Commercial</button>
             </div>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="gallery-grid">
-            <!-- Project 1 -->
             <div class="gallery-item bg-kvm-light rounded-2xl overflow-hidden border border-gray-200 shadow-sm" data-category="painting">
               <div class="relative h-56 bg-gray-900 overflow-hidden group">
                 <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" alt="Wall Panelling & Interior Painting" class="w-full h-full object-cover transition duration-500 group-hover:scale-105" />
@@ -516,7 +500,6 @@
               </div>
             </div>
 
-            <!-- Project 2 -->
             <div class="gallery-item bg-kvm-light rounded-2xl overflow-hidden border border-gray-200 shadow-sm" data-category="repairs">
               <div class="relative h-56 bg-gray-900 overflow-hidden group">
                 <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Door Alignment & Lock Upgrade" class="w-full h-full object-cover transition duration-500 group-hover:scale-105" />
@@ -531,7 +514,6 @@
               </div>
             </div>
 
-            <!-- Project 3 -->
             <div class="gallery-item bg-kvm-light rounded-2xl overflow-hidden border border-gray-200 shadow-sm" data-category="commercial">
               <div class="relative h-56 bg-gray-900 overflow-hidden group">
                 <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="Office Maintenance & Mounting" class="w-full h-full object-cover transition duration-500 group-hover:scale-105" />
@@ -549,12 +531,11 @@
         </div>
       </div>
 
-      <!-- SECTION 6 & 7: ABOUT PREVIEW + WHY CHOOSE KVM BUSINESS (6 Differentials) -->
+      <!-- SECTION 6 & 7: ABOUT PREVIEW + WHY CHOOSE KVM BUSINESS -->
       <div class="py-20 bg-kvm-light border-t border-gray-200">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            
-            <!-- About Intro -->
+
             <div class="lg:col-span-5">
               <span class="text-xs font-bold uppercase tracking-widest text-kvm-orange">About KVM Business</span>
               <h2 class="text-3xl sm:text-4xl font-extrabold text-kvm-black mt-2 mb-5">
@@ -572,7 +553,6 @@
               </button>
             </div>
 
-            <!-- 6 Differentials -->
             <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
               <div class="bg-white p-5 rounded-xl border border-gray-200 shadow-sm flex items-start gap-3.5">
                 <i data-lucide="message-square-check" class="w-6 h-6 text-kvm-orange shrink-0 mt-0.5"></i>
@@ -627,7 +607,7 @@
         </div>
       </div>
 
-      <!-- SECTION 8: GOOGLE REVIEWS (17 Five-Star Reviews) -->
+      <!-- SECTION 8: GOOGLE REVIEWS -->
       <div class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div class="flex flex-col md:flex-row md:items-center justify-between mb-12 gap-6">
@@ -696,8 +676,7 @@
       <!-- SECTION 9 & 10: WHO WE SERVE + SERVICE AREAS -->
       <div class="py-20 bg-kvm-dark text-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
-          <!-- Who We Serve -->
+
           <div class="mb-20">
             <div class="text-center max-w-2xl mx-auto mb-10">
               <span class="text-xs font-bold uppercase tracking-widest text-kvm-yellow">Industries & Clients</span>
@@ -739,7 +718,6 @@
             </div>
           </div>
 
-          <!-- Service Areas (4 Counties) -->
           <div>
             <div class="text-center max-w-2xl mx-auto mb-10">
               <span class="text-xs font-bold uppercase tracking-widest text-kvm-orange">Coverage Across Leinster</span>
@@ -821,8 +799,6 @@
       </div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-20">
-        
-        <!-- Brand Story & Manifesto -->
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           <div class="lg:col-span-7 space-y-5 text-gray-700 leading-relaxed text-base sm:text-lg">
             <h2 class="text-2xl sm:text-3xl font-extrabold text-kvm-black">Our Commitment to Every Property</h2>
@@ -842,7 +818,6 @@
             </div>
           </div>
 
-          <!-- Mission & Vision -->
           <div class="lg:col-span-5 space-y-6">
             <div class="bg-kvm-black text-white p-8 rounded-2xl border border-neutral-800">
               <div class="inline-flex items-center gap-2 text-kvm-yellow font-bold text-xs uppercase tracking-wider mb-2">
@@ -864,7 +839,6 @@
           </div>
         </div>
 
-        <!-- 9 Core Values -->
         <div>
           <div class="text-center max-w-2xl mx-auto mb-10">
             <span class="text-xs font-bold uppercase tracking-widest text-kvm-orange">What Guides Us</span>
@@ -883,7 +857,6 @@
           </div>
         </div>
 
-        <!-- THE KVM STANDARD (10-Step Workflow) -->
         <div class="bg-kvm-black text-white rounded-3xl p-8 sm:p-12">
           <div class="max-w-3xl mb-10">
             <span class="text-xs font-bold uppercase tracking-widest text-kvm-yellow">Service Excellence Framework</span>
@@ -892,46 +865,16 @@
           </div>
 
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
-            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl">
-              <span class="text-xs font-extrabold text-kvm-yellow">STEP 01</span>
-              <h4 class="font-bold text-sm mt-1">Customer Enquiry</h4>
-            </div>
-            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl">
-              <span class="text-xs font-extrabold text-kvm-yellow">STEP 02</span>
-              <h4 class="font-bold text-sm mt-1">Initial Response</h4>
-            </div>
-            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl">
-              <span class="text-xs font-extrabold text-kvm-yellow">STEP 03</span>
-              <h4 class="font-bold text-sm mt-1">Problem Assessment</h4>
-            </div>
-            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl">
-              <span class="text-xs font-extrabold text-kvm-yellow">STEP 04</span>
-              <h4 class="font-bold text-sm mt-1">Clear Quotation</h4>
-            </div>
-            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl">
-              <span class="text-xs font-extrabold text-kvm-yellow">STEP 05</span>
-              <h4 class="font-bold text-sm mt-1">Scheduling & Confirmation</h4>
-            </div>
-            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl">
-              <span class="text-xs font-extrabold text-kvm-orange">STEP 06</span>
-              <h4 class="font-bold text-sm mt-1">Professional Service</h4>
-            </div>
-            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl">
-              <span class="text-xs font-extrabold text-kvm-orange">STEP 07</span>
-              <h4 class="font-bold text-sm mt-1">Cleaning & Inspection</h4>
-            </div>
-            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl">
-              <span class="text-xs font-extrabold text-kvm-orange">STEP 08</span>
-              <h4 class="font-bold text-sm mt-1">Before & After Photos</h4>
-            </div>
-            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl">
-              <span class="text-xs font-extrabold text-kvm-orange">STEP 09</span>
-              <h4 class="font-bold text-sm mt-1">Customer Follow-Up</h4>
-            </div>
-            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl">
-              <span class="text-xs font-extrabold text-kvm-orange">STEP 10</span>
-              <h4 class="font-bold text-sm mt-1">Review Request</h4>
-            </div>
+            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl"><span class="text-xs font-extrabold text-kvm-yellow">STEP 01</span><h4 class="font-bold text-sm mt-1">Customer Enquiry</h4></div>
+            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl"><span class="text-xs font-extrabold text-kvm-yellow">STEP 02</span><h4 class="font-bold text-sm mt-1">Initial Response</h4></div>
+            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl"><span class="text-xs font-extrabold text-kvm-yellow">STEP 03</span><h4 class="font-bold text-sm mt-1">Problem Assessment</h4></div>
+            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl"><span class="text-xs font-extrabold text-kvm-yellow">STEP 04</span><h4 class="font-bold text-sm mt-1">Clear Quotation</h4></div>
+            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl"><span class="text-xs font-extrabold text-kvm-yellow">STEP 05</span><h4 class="font-bold text-sm mt-1">Scheduling & Confirmation</h4></div>
+            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl"><span class="text-xs font-extrabold text-kvm-orange">STEP 06</span><h4 class="font-bold text-sm mt-1">Professional Service</h4></div>
+            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl"><span class="text-xs font-extrabold text-kvm-orange">STEP 07</span><h4 class="font-bold text-sm mt-1">Cleaning & Inspection</h4></div>
+            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl"><span class="text-xs font-extrabold text-kvm-orange">STEP 08</span><h4 class="font-bold text-sm mt-1">Before & After Photos</h4></div>
+            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl"><span class="text-xs font-extrabold text-kvm-orange">STEP 09</span><h4 class="font-bold text-sm mt-1">Customer Follow-Up</h4></div>
+            <div class="bg-kvm-card border border-neutral-800 p-4 rounded-xl"><span class="text-xs font-extrabold text-kvm-orange">STEP 10</span><h4 class="font-bold text-sm mt-1">Review Request</h4></div>
           </div>
 
           <div class="mt-10 pt-8 border-t border-neutral-800 flex flex-col sm:flex-row items-center justify-between gap-4">
@@ -941,7 +884,6 @@
             </button>
           </div>
         </div>
-
       </div>
     </section>
 
@@ -957,7 +899,6 @@
             Browse our full range of residential and commercial maintenance solutions across Dublin, Wicklow, Meath, and Kildare. Click any service to request a tailored quote.
           </p>
 
-          <!-- Search & Category Filter -->
           <div class="mt-8 flex flex-col md:flex-row gap-4">
             <div class="relative flex-1 max-w-md">
               <i data-lucide="search" class="w-5 h-5 text-gray-400 absolute left-3.5 top-3.5"></i>
@@ -979,8 +920,6 @@
       </div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-10" id="services-catalog-container">
-        
-        <!-- Category 1: General Maintenance -->
         <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="general">
           <div class="flex items-center gap-3 mb-6">
             <div class="p-2.5 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="wrench" class="w-6 h-6"></i></div>
@@ -992,32 +931,31 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">General Handyman Services</span>
-              <button onclick="quoteForService('General Handyman Services')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
+              <button onclick="quoteForService('General Property Maintenance / Handyman')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Property Repairs</span>
-              <button onclick="quoteForService('Property Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
+              <button onclick="quoteForService('General Property Maintenance / Handyman')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Preventive Maintenance</span>
-              <button onclick="quoteForService('Preventive Maintenance')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
+              <button onclick="quoteForService('General Property Maintenance / Handyman')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Property Inspections</span>
-              <button onclick="quoteForService('Property Inspections')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
+              <button onclick="quoteForService('General Property Maintenance / Handyman')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">End of Tenancy Repairs</span>
-              <button onclick="quoteForService('End of Tenancy Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
+              <button onclick="quoteForService('General Property Maintenance / Handyman')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">General Building Maintenance</span>
-              <button onclick="quoteForService('General Building Maintenance')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
+              <button onclick="quoteForService('General Property Maintenance / Handyman')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
             </div>
           </div>
         </div>
 
-        <!-- Category 2: Painting & Decorating -->
         <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="painting">
           <div class="flex items-center gap-3 mb-6">
             <div class="p-2.5 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="paint-roller" class="w-6 h-6"></i></div>
@@ -1029,32 +967,31 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Interior Painting</span>
-              <button onclick="quoteForService('Interior Painting')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
+              <button onclick="quoteForService('Painting & Decorating')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Exterior Painting</span>
-              <button onclick="quoteForService('Exterior Painting')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
+              <button onclick="quoteForService('Painting & Decorating')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Wall Preparation</span>
-              <button onclick="quoteForService('Wall Preparation')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
+              <button onclick="quoteForService('Painting & Decorating')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Minor Plaster Repairs</span>
-              <button onclick="quoteForService('Minor Plaster Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
+              <button onclick="quoteForService('Painting & Decorating')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Touch-Ups & Refresh</span>
-              <button onclick="quoteForService('Painting Touch-Ups')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
+              <button onclick="quoteForService('Painting & Decorating')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Commercial Painting</span>
-              <button onclick="quoteForService('Commercial Painting')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
+              <button onclick="quoteForService('Painting & Decorating')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg hover:bg-kvm-yellowHover shrink-0">Quote</button>
             </div>
           </div>
         </div>
 
-        <!-- Category 3: Carpentry & Installations -->
         <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="carpentry">
           <div class="flex items-center gap-3 mb-6">
             <div class="p-2.5 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="hammer" class="w-6 h-6"></i></div>
@@ -1066,40 +1003,39 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
               <span class="font-semibold text-sm text-gray-900">Furniture Assembly</span>
-              <button onclick="quoteForService('Furniture Assembly')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Carpentry & Furniture Assembly')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
               <span class="font-semibold text-sm text-gray-900">TV Mounting</span>
-              <button onclick="quoteForService('TV Mounting')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Carpentry & Furniture Assembly')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
               <span class="font-semibold text-sm text-gray-900">Shelving Installation</span>
-              <button onclick="quoteForService('Shelving Installation')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Carpentry & Furniture Assembly')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
               <span class="font-semibold text-sm text-gray-900">Curtain & Blind Fitting</span>
-              <button onclick="quoteForService('Curtain & Blind Installation')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Carpentry & Furniture Assembly')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
               <span class="font-semibold text-sm text-gray-900">Picture & Mirror Hanging</span>
-              <button onclick="quoteForService('Picture & Mirror Hanging')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Carpentry & Furniture Assembly')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
               <span class="font-semibold text-sm text-gray-900">Wall Panelling</span>
-              <button onclick="quoteForService('Wall Panelling')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Carpentry & Furniture Assembly')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
               <span class="font-semibold text-sm text-gray-900">Skirting Boards</span>
-              <button onclick="quoteForService('Skirting Boards')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Carpentry & Furniture Assembly')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
               <span class="font-semibold text-sm text-gray-900">Minor Carpentry Repairs</span>
-              <button onclick="quoteForService('Minor Carpentry Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Carpentry & Furniture Assembly')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
           </div>
         </div>
 
-        <!-- Category 4: Doors & Windows -->
         <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="doors">
           <div class="flex items-center gap-3 mb-6">
             <div class="p-2.5 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="door-open" class="w-6 h-6"></i></div>
@@ -1111,28 +1047,27 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Door Repairs & Alignment</span>
-              <button onclick="quoteForService('Door Repairs & Adjustment')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Doors & Windows')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Window Repairs & Hinges</span>
-              <button onclick="quoteForService('Window Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Doors & Windows')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Hinges & Handles Replacement</span>
-              <button onclick="quoteForService('Hinges & Handles')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Doors & Windows')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Lock Replacement</span>
-              <button onclick="quoteForService('Lock Replacement')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Doors & Windows')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Draught Sealing</span>
-              <button onclick="quoteForService('Draught Sealing')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Doors & Windows')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
           </div>
         </div>
 
-        <!-- Category 5: Plumbing -->
         <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="plumbing">
           <div class="flex items-center gap-3 mb-6">
             <div class="p-2.5 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="droplets" class="w-6 h-6"></i></div>
@@ -1144,32 +1079,31 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Minor Plumbing Repairs</span>
-              <button onclick="quoteForService('Minor Plumbing Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Plumbing Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Tap Replacement</span>
-              <button onclick="quoteForService('Tap Replacement')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Plumbing Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Toilet Repairs & Flush Mechanisms</span>
-              <button onclick="quoteForService('Toilet Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Plumbing Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Leak Investigation</span>
-              <button onclick="quoteForService('Leak Investigation')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Plumbing Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Silicone & Bathroom Sealing</span>
-              <button onclick="quoteForService('Silicone & Sealing')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Plumbing Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-3">
               <span class="font-semibold text-sm text-gray-900">Minor Drainage Issues</span>
-              <button onclick="quoteForService('Minor Drainage Issues')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Plumbing Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
           </div>
         </div>
 
-        <!-- Category 6: Electrical (with Irish Regulatory Note) -->
         <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="electrical">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
             <div class="flex items-center gap-3">
@@ -1187,24 +1121,23 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
               <span class="font-semibold text-sm text-gray-900">Light Fixture Installation</span>
-              <button onclick="quoteForService('Light Fixture Installation')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Electrical Services')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
               <span class="font-semibold text-sm text-gray-900">Socket & Switch Replacement</span>
-              <button onclick="quoteForService('Socket & Switch Replacement')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Electrical Services')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
               <span class="font-semibold text-sm text-gray-900">Electrical Fault Investigation</span>
-              <button onclick="quoteForService('Electrical Fault Investigation')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Electrical Services')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
             <div class="service-item p-4 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center gap-2">
               <span class="font-semibold text-sm text-gray-900">Minor Electrical Repairs</span>
-              <button onclick="quoteForService('Minor Electrical Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
+              <button onclick="quoteForService('Electrical Services')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-2.5 py-1.5 rounded-lg shrink-0">Quote</button>
             </div>
           </div>
         </div>
 
-        <!-- Category 7 & 8: Walls/Floors & Exterior -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div class="service-category-block bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 shadow-sm" data-cat="finishing">
             <div class="flex items-center gap-3 mb-6">
@@ -1217,15 +1150,15 @@
             <div class="space-y-3">
               <div class="service-item p-3.5 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center">
                 <span class="font-semibold text-sm text-gray-900">Drywall / Plasterboard Repairs</span>
-                <button onclick="quoteForService('Drywall / Plasterboard Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</button>
+                <button onclick="quoteForService('Walls, Floors & Finishing')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</button>
               </div>
               <div class="service-item p-3.5 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center">
                 <span class="font-semibold text-sm text-gray-900">Minor Flooring & Tile Repairs</span>
-                <button onclick="quoteForService('Minor Flooring & Tile Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</button>
+                <button onclick="quoteForService('Walls, Floors & Finishing')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</button>
               </div>
               <div class="service-item p-3.5 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center">
                 <span class="font-semibold text-sm text-gray-900">Silicone & Caulking</span>
-                <button onclick="quoteForService('Silicone & Caulking')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</button>
+                <button onclick="quoteForService('Walls, Floors & Finishing')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</button>
               </div>
             </div>
           </div>
@@ -1241,20 +1174,19 @@
             <div class="space-y-3">
               <div class="service-item p-3.5 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center">
                 <span class="font-semibold text-sm text-gray-900">Fence, Gate & Deck Repairs</span>
-                <button onclick="quoteForService('Fence, Gate & Deck Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</button>
+                <button onclick="quoteForService('Exterior Maintenance')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</button>
               </div>
               <div class="service-item p-3.5 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center">
                 <span class="font-semibold text-sm text-gray-900">Gutter Cleaning & Exterior Repairs</span>
-                <button onclick="quoteForService('Gutter Cleaning & Exterior Repairs')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</button>
+                <button onclick="quoteForService('Exterior Maintenance')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</button>
               </div>
               <div class="service-item p-3.5 rounded-xl bg-kvm-light border border-gray-200 flex justify-between items-center">
                 <span class="font-semibold text-sm text-gray-900">Pressure Washing (via vetted partners)</span>
-                <button onclick="quoteForService('Pressure Washing')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</button>
+                <button onclick="quoteForService('Exterior Maintenance')" class="text-xs font-bold bg-kvm-yellow text-kvm-black px-3 py-1.5 rounded-lg">Quote</button>
               </div>
             </div>
           </div>
         </div>
-
       </div>
     </section>
 
@@ -1295,7 +1227,6 @@
           </div>
         </div>
 
-        <!-- Residential FAQ Accordion -->
         <div class="max-w-3xl mx-auto">
           <h2 class="text-2xl sm:text-3xl font-extrabold text-kvm-black text-center mb-8">Frequently Asked Questions</h2>
           <div class="space-y-3">
@@ -1352,8 +1283,6 @@
       </div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-20">
-        
-        <!-- Commercial Capabilities Grid -->
         <div>
           <div class="max-w-2xl mb-10">
             <h2 class="text-2xl sm:text-3xl font-extrabold text-kvm-black">Built for Property Managers, Landlords & Businesses</h2>
@@ -1399,7 +1328,6 @@
           </div>
         </div>
 
-        <!-- KVM CARE — UPCOMING MAINTENANCE PLANS (Preview / Register Interest, No Unconfirmed Pricing) -->
         <div class="bg-kvm-black text-white rounded-3xl p-8 sm:p-12 border border-neutral-800">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-10">
             <div>
@@ -1460,7 +1388,6 @@
             </div>
           </div>
         </div>
-
       </div>
     </section>
 
@@ -1479,8 +1406,6 @@
       </div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10">
-        
-        <!-- County Cards -->
         <div id="area-dublin" class="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-4">
             <div class="flex items-center gap-3">
@@ -1540,7 +1465,6 @@
             Professional repairs, assembly, painting, and property management support across North and Central Kildare — including Naas, Maynooth, Celbridge, Leixlip, Sallins, and Newbridge.
           </p>
         </div>
-
       </div>
     </section>
 
@@ -1559,12 +1483,11 @@
       </div>
 
       <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        
-        <!-- Interactive Form Container -->
+
         <div id="quote-form-wrapper" class="bg-white border border-gray-200 rounded-3xl p-6 sm:p-10 shadow-xl">
-          <form id="smart-quote-form" onsubmit="handleQuoteSubmit(event)" class="space-y-6">
-            
-            <!-- Step A: Contact Details -->
+          <form id="smart-quote-form" action="https://formspree.io/f/xkjradpz" method="POST" enctype="multipart/form-data" onsubmit="handleQuoteSubmit(event)" class="space-y-6">
+            <input type="hidden" name="_subject" value="New Quote Request — KVM Business (kvmbusiness.com)" />
+
             <div>
               <h2 class="text-lg font-extrabold text-kvm-black border-b border-gray-200 pb-2 mb-4 flex items-center gap-2">
                 <span class="w-6 h-6 rounded-full bg-kvm-yellow text-kvm-black text-xs font-extrabold flex items-center justify-center">1</span>
@@ -1573,20 +1496,19 @@
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
                   <label for="q-name" class="block text-xs font-bold text-gray-700 uppercase mb-1.5">Full Name *</label>
-                  <input type="text" id="q-name" required placeholder="e.g. John Murphy" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40" />
+                  <input type="text" id="q-name" name="full_name" required placeholder="e.g. John Murphy" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40" />
                 </div>
                 <div>
                   <label for="q-phone" class="block text-xs font-bold text-gray-700 uppercase mb-1.5">Phone Number *</label>
-                  <input type="tel" id="q-phone" required placeholder="e.g. 087 123 4567" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40" />
+                  <input type="tel" id="q-phone" name="phone" required placeholder="e.g. 083 364 9106" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40" />
                 </div>
                 <div>
                   <label for="q-email" class="block text-xs font-bold text-gray-700 uppercase mb-1.5">Email Address *</label>
-                  <input type="email" id="q-email" required placeholder="you@example.ie" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40" />
+                  <input type="email" id="q-email" name="email" required placeholder="you@example.ie" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40" />
                 </div>
               </div>
             </div>
 
-            <!-- Step B: Property & Service Info -->
             <div>
               <h2 class="text-lg font-extrabold text-kvm-black border-b border-gray-200 pb-2 mb-4 flex items-center gap-2">
                 <span class="w-6 h-6 rounded-full bg-kvm-yellow text-kvm-black text-xs font-extrabold flex items-center justify-center">2</span>
@@ -1595,7 +1517,7 @@
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
                   <label for="q-type" class="block text-xs font-bold text-gray-700 uppercase mb-1.5">Customer Type *</label>
-                  <select id="q-type" required class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40">
+                  <select id="q-type" name="customer_type" required class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40">
                     <option value="Residential">Residential (Homeowner / Tenant)</option>
                     <option value="Landlord">Landlord</option>
                     <option value="Property Manager">Property Manager / Estate Agent</option>
@@ -1605,8 +1527,8 @@
 
                 <div>
                   <label for="q-service" class="block text-xs font-bold text-gray-700 uppercase mb-1.5">Service Required *</label>
-                  <select id="q-service" required class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40">
-                    <option value="General Property Maintenance">General Property Maintenance / Handyman</option>
+                  <select id="q-service" name="service" required class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40">
+                    <option value="General Property Maintenance / Handyman">General Property Maintenance / Handyman</option>
                     <option value="Painting & Decorating">Painting & Decorating</option>
                     <option value="Carpentry & Furniture Assembly">Carpentry & Furniture Assembly</option>
                     <option value="Doors & Windows">Doors & Windows</option>
@@ -1621,12 +1543,11 @@
 
                 <div>
                   <label for="q-location" class="block text-xs font-bold text-gray-700 uppercase mb-1.5">Location / County / Eircode *</label>
-                  <input type="text" id="q-location" required placeholder="e.g. Dublin 14 / D14 XXXX" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40" />
+                  <input type="text" id="q-location" name="location_eircode" required placeholder="e.g. Dublin 14 / D14 XXXX" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40" />
                 </div>
               </div>
             </div>
 
-            <!-- Step C: Problem Description & Photos -->
             <div>
               <h2 class="text-lg font-extrabold text-kvm-black border-b border-gray-200 pb-2 mb-4 flex items-center gap-2">
                 <span class="w-6 h-6 rounded-full bg-kvm-yellow text-kvm-black text-xs font-extrabold flex items-center justify-center">3</span>
@@ -1635,10 +1556,9 @@
 
               <div class="mb-4">
                 <label for="q-description" class="block text-xs font-bold text-gray-700 uppercase mb-1.5">Description of the Problem or Work Required *</label>
-                <textarea id="q-description" rows="4" required placeholder="Please describe what needs repairing, installing, or maintaining (dimensions, quantities, materials if known)..." class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40"></textarea>
+                <textarea id="q-description" name="description" rows="4" required placeholder="Please describe what needs repairing, installing, or maintaining (dimensions, quantities, materials if known)..." class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black focus:ring-2 focus:ring-kvm-yellow/40"></textarea>
               </div>
 
-              <!-- Photo Upload Dropzone -->
               <div class="mb-4">
                 <label class="block text-xs font-bold text-gray-700 uppercase mb-1.5">Upload Photos (Optional — Helps Us Quote Faster)</label>
                 <label for="q-photos" class="flex flex-col items-center justify-center w-full h-32 border-2 border-dashed border-gray-300 hover:border-kvm-yellow rounded-2xl cursor-pointer bg-kvm-light hover:bg-yellow-50/30 transition">
@@ -1647,7 +1567,7 @@
                     <p class="text-xs sm:text-sm text-gray-700 font-semibold">Click to attach photos of the area or item</p>
                     <p class="text-[11px] text-gray-500 mt-0.5">JPG, PNG or HEIC (Max 5 images)</p>
                   </div>
-                  <input id="q-photos" type="file" accept="image/*" multiple class="hidden" onchange="previewUploadedPhotos(event)" />
+                  <input id="q-photos" name="photos" type="file" accept="image/*" multiple class="hidden" onchange="previewUploadedPhotos(event)" />
                 </label>
                 <div id="photo-preview-list" class="flex flex-wrap gap-3 mt-3"></div>
               </div>
@@ -1655,12 +1575,12 @@
               <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div>
                   <label for="q-date" class="block text-xs font-bold text-gray-700 uppercase mb-1.5">Preferred Date</label>
-                  <input type="date" id="q-date" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black" />
+                  <input type="date" id="q-date" name="preferred_date" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black" />
                 </div>
 
                 <div>
                   <label for="q-urgency" class="block text-xs font-bold text-gray-700 uppercase mb-1.5">Urgency</label>
-                  <select id="q-urgency" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white focus:outline-none focus:border-kvm-black">
+                  <select id="q-urgency" name="urgency" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white focus:outline-none focus:border-kvm-black">
                     <option value="Flexible / Standard">Flexible / Within 1–2 Weeks</option>
                     <option value="This Week">Soon / Within a Few Days</option>
                     <option value="Urgent">Urgent / Priority Attention</option>
@@ -1669,15 +1589,14 @@
 
                 <div>
                   <label for="q-notes" class="block text-xs font-bold text-gray-700 uppercase mb-1.5">Additional Information</label>
-                  <input type="text" id="q-notes" placeholder="Parking info, tenant contact, etc." class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black" />
+                  <input type="text" id="q-notes" name="additional_info" placeholder="Parking info, tenant contact, etc." class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black" />
                 </div>
               </div>
             </div>
 
-            <!-- GDPR Consent -->
             <div class="bg-kvm-light p-4 rounded-xl border border-gray-200">
               <label class="flex items-start gap-3 cursor-pointer">
-                <input type="checkbox" id="q-gdpr" required class="mt-1 w-4 h-4 rounded border-gray-300 text-kvm-black focus:ring-kvm-yellow" />
+                <input type="checkbox" id="q-gdpr" name="gdpr_consent" value="Agreed" required class="mt-1 w-4 h-4 rounded border-gray-300 text-kvm-black focus:ring-kvm-yellow" />
                 <span class="text-xs text-gray-600 leading-relaxed">
                   I consent to KVM Business storing and processing my contact details and uploaded photos solely for the purpose of preparing a quote and communicating regarding my enquiry, in accordance with Irish & EU GDPR regulations and our <button type="button" onclick="openPrivacyModal()" class="underline font-semibold text-kvm-black hover:text-kvm-orange">Privacy Policy</button>. *
                 </span>
@@ -1688,7 +1607,7 @@
               <span>Submit Quote Request</span>
               <i data-lucide="send" class="w-5 h-5"></i>
             </button>
-              <p id="quote-form-status" class="mt-3 text-sm font-medium hidden" role="status"></p>
+            <p id="quote-form-status" class="mt-3 text-sm font-medium hidden" role="status"></p>
           </form>
         </div>
 
@@ -1699,7 +1618,7 @@
           </div>
           <h2 class="text-2xl sm:text-3xl font-extrabold text-kvm-black mb-3">Quote Request Received!</h2>
           <p class="text-gray-600 max-w-xl mx-auto mb-6 leading-relaxed">
-            Thank you, <span id="conf-name" class="font-bold text-kvm-black"></span>. Your request for <span id="conf-service" class="font-bold text-kvm-black"></span> has been logged under <strong>The KVM Standard</strong>. We aim to respond within 45 minutes during business hours.
+            Thank you, <span id="conf-name" class="font-bold text-kvm-black"></span>. Your request for <span id="conf-service" class="font-bold text-kvm-black"></span> has been sent and logged under <strong>The KVM Standard</strong>. We aim to respond within 45 minutes during business hours.
           </p>
           <div class="bg-kvm-light rounded-2xl p-5 max-w-lg mx-auto mb-8 text-left text-xs text-gray-600 space-y-1.5 border border-gray-200">
             <div class="font-bold text-kvm-black text-sm mb-1">Next Steps:</div>
@@ -1720,88 +1639,6 @@
       </div>
     </section>
 
-      <!--FormsFree function  -->
-<button type="submit" id="quote-submit-btn" class="w-full bg-kvm-yellow hover:bg-kvm-yellowHover text-kvm-black font-display font-extrabold text-base py-4 rounded-xl shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2">
-  <span>Submit Quote Request</span>
-  <i data-lucide="send" class="w-5 h-5"></i>
-</button>
-<p id="quote-form-status" class="mt-3 text-sm font-medium hidden" role="status"></p>
-
-<script>
-  (function () {
-    const FORMSPREE_ENDPOINT = "https://formspree.io/f/xkjradpz";
-    const form = document.getElementById("quote-form");
-    const submitBtn = document.getElementById("quote-submit-btn");
-
-    if (!form || !submitBtn) return;
-
-    // Create a status element right below the submit button if one doesn't exist yet
-    let statusEl = document.getElementById("quote-form-status");
-    if (!statusEl) {
-      statusEl = document.createElement("p");
-      statusEl.id = "quote-form-status";
-      statusEl.setAttribute("role", "status");
-      statusEl.className = "mt-3 text-sm font-medium hidden";
-      submitBtn.insertAdjacentElement("afterend", statusEl);
-    }
-
-    form.addEventListener("submit", async function (event) {
-      event.preventDefault();
-
-      const originalBtnHtml = submitBtn.innerHTML;
-      submitBtn.disabled = true;
-      submitBtn.classList.add("opacity-70", "cursor-not-allowed");
-      submitBtn.innerHTML = "<span>Sending Request...</span>";
-      statusEl.classList.add("hidden");
-
-      try {
-        const formData = new FormData(form);
-
-        if (!formData.has("_subject")) {
-          const clientName =
-            formData.get("Name") ||
-            formData.get("name") ||
-            formData.get("Full Name") ||
-            formData.get("fullName") ||
-            "Website Visitor";
-          formData.append("_subject", `New Quote Request from ${clientName} — KVM Business`);
-        }
-
-        const response = await fetch(FORMSPREE_ENDPOINT, {
-          method: "POST",
-          body: formData,
-          headers: {
-            Accept: "application/json",
-          },
-        });
-
-        if (response.ok) {
-          form.reset();
-          statusEl.textContent = "Thank you! Your quote request has been sent.";
-          statusEl.className = "mt-3 text-sm font-semibold text-emerald-500";
-        } else {
-          const data = await response.json().catch(() => ({}));
-          const errorMessage =
-            data && Array.isArray(data.errors) && data.errors.length > 0
-              ? data.errors.map((err) => err.message).join(", ")
-              : "Could not send your request. Please try again or contact info@kvmbusiness.com.";
-          statusEl.textContent = errorMessage;
-          statusEl.className = "mt-3 text-sm font-semibold text-red-500";
-        }
-      } catch (err) {
-        statusEl.textContent = "Connection error while sending. Please try again or contact info@kvmbusiness.com.";
-        statusEl.className = "mt-3 text-sm font-semibold text-red-500";
-      } finally {
-        submitBtn.disabled = false;
-        submitBtn.classList.remove("opacity-70", "cursor-not-allowed");
-        submitBtn.innerHTML = originalBtnHtml;
-        if (window.lucide && typeof window.lucide.createIcons === "function") {
-          window.lucide.createIcons();
-        }
-      }
-    });
-  })();
-</script>
     <!-- =================================================================== -->
     <!-- VIEW 8: CONTACT PAGE -->
     <!-- =================================================================== -->
@@ -1818,8 +1655,7 @@
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
-          
-          <!-- Contact Information Cards -->
+
           <div class="lg:col-span-5 space-y-5">
             <div class="p-6 rounded-2xl bg-kvm-light border border-gray-200 flex items-start gap-4">
               <div class="p-3 rounded-xl bg-kvm-black text-kvm-yellow"><i data-lucide="phone" class="w-6 h-6"></i></div>
@@ -1870,39 +1706,39 @@
             </a>
           </div>
 
-          <!-- Quick Message Form -->
           <div class="lg:col-span-7 bg-white border border-gray-200 rounded-3xl p-8 shadow-lg">
             <h2 class="text-2xl font-extrabold text-kvm-black mb-2">Send Us a Message</h2>
             <p class="text-sm text-gray-600 mb-6">Need a detailed repair quote with photo uploads? <button onclick="navigateTo('quote')" class="font-bold text-kvm-orange underline">Use our Smart Quote Form here</button>.</p>
 
-            <form onsubmit="handleQuickContact(event)" class="space-y-4">
+            <form id="quick-contact-form" action="https://formspree.io/f/xkjradpz" method="POST" onsubmit="handleQuickContact(event)" class="space-y-4">
+              <input type="hidden" name="_subject" value="New Contact Message — KVM Business (kvmbusiness.com)" />
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Full Name *</label>
-                  <input type="text" required placeholder="Your name" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black" />
+                  <input type="text" name="name" required placeholder="Your name" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black" />
                 </div>
                 <div>
                   <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Phone or Email *</label>
-                  <input type="text" required placeholder="087... or email@example.ie" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black" />
+                  <input type="text" name="contact" required placeholder="083... or email@example.ie" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black" />
                 </div>
               </div>
 
               <div>
                 <label class="block text-xs font-bold text-gray-700 uppercase mb-1">County / Location</label>
-                <select class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white focus:outline-none focus:border-kvm-black">
-                  <option>Dublin</option>
-                  <option>Wicklow</option>
-                  <option>Meath</option>
-                  <option>Kildare</option>
+                <select name="county" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm bg-white focus:outline-none focus:border-kvm-black">
+                  <option value="Dublin">Dublin</option>
+                  <option value="Wicklow">Wicklow</option>
+                  <option value="Meath">Meath</option>
+                  <option value="Kildare">Kildare</option>
                 </select>
               </div>
 
               <div>
                 <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Message *</label>
-                <textarea rows="5" required placeholder="How can KVM Business help with your property?" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black"></textarea>
+                <textarea name="message" rows="5" required placeholder="How can KVM Business help with your property?" class="w-full border border-gray-300 rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-kvm-black"></textarea>
               </div>
 
-              <button type="submit" class="w-full bg-kvm-yellow hover:bg-kvm-yellowHover text-kvm-black font-display font-bold py-4 rounded-xl shadow transition">
+              <button type="submit" id="contact-submit-btn" class="w-full bg-kvm-yellow hover:bg-kvm-yellowHover text-kvm-black font-display font-bold py-4 rounded-xl shadow transition">
                 Send Message
               </button>
             </form>
@@ -1910,6 +1746,7 @@
             <div id="quick-contact-msg" class="hidden mt-4 p-4 rounded-xl bg-green-50 border border-green-200 text-green-800 text-sm font-medium">
               Thank you! Your message has been sent to KVM Business. We will be in touch shortly.
             </div>
+            <div id="quick-contact-err" class="hidden mt-4 p-4 rounded-xl bg-red-50 border border-red-200 text-red-800 text-sm font-medium"></div>
           </div>
 
         </div>
@@ -1924,8 +1761,7 @@
   <footer class="bg-kvm-black text-gray-400 border-t border-neutral-800">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
-        
-        <!-- Brand Column -->
+
         <div>
           <button onclick="navigateTo('home')" class="text-left focus:outline-none mb-4 block">
             <span class="font-display font-extrabold text-2xl tracking-tight text-kvm-yellow italic">Kvm</span>
@@ -1941,7 +1777,6 @@
           </div>
         </div>
 
-        <!-- Quick Navigation -->
         <div>
           <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Company</h4>
           <ul class="space-y-2.5 text-sm">
@@ -1954,7 +1789,6 @@
           </ul>
         </div>
 
-        <!-- Service Areas -->
         <div>
           <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Service Areas</h4>
           <ul class="space-y-2.5 text-sm">
@@ -1965,11 +1799,10 @@
           </ul>
         </div>
 
-        <!-- Contact & Legal -->
         <div>
           <h4 class="text-white font-bold text-sm uppercase tracking-wider mb-4">Contact</h4>
           <ul class="space-y-2.5 text-sm">
-            <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-kvm-yellow"></i> <a href="tel:+353833649106" class="hover:text-white">+353 (0)1 000 0000</a></li>
+            <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4 text-kvm-yellow"></i> <a href="tel:+353833649106" class="hover:text-white">+353 83 364 9106</a></li>
             <li class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4 text-kvm-yellow"></i> <a href="mailto:info@kvmbusiness.com" class="hover:text-white">info@kvmbusiness.com</a></li>
             <li class="flex items-center gap-2"><i data-lucide="globe" class="w-4 h-4 text-kvm-yellow"></i> <span>kvmbusiness.com</span></li>
           </ul>
@@ -1989,7 +1822,7 @@
   </footer>
 
   <!-- ===================================================================== -->
-  <!-- FLOATING MOBILE ACTION BAR (Call Now + WhatsApp + Free Quote) -->
+  <!-- FLOATING MOBILE ACTION BAR -->
   <!-- ===================================================================== -->
   <div class="fixed bottom-0 inset-x-0 z-40 lg:hidden bg-kvm-black/95 backdrop-blur-md border-t border-neutral-800 px-3 py-2.5 grid grid-cols-3 gap-2 shadow-2xl">
     <a href="tel:+353833649106" class="flex items-center justify-center gap-1.5 bg-neutral-800 text-white font-bold text-xs py-2.5 rounded-xl">
@@ -2036,28 +1869,26 @@
   </div>
 
   <!-- ===================================================================== -->
-  <!-- INTERACTIVE SPA LOGIC -->
+  <!-- INTERACTIVE SPA & FORMSPREE LOGIC -->
   <!-- ===================================================================== -->
   <script>
-    // Initialize Lucide icons
+    const FORMSPREE_ENDPOINT = "https://formspree.io/f/xkjradpz";
+
     lucide.createIcons();
 
     const views = ['home', 'about', 'services', 'residential', 'commercial', 'areas', 'quote', 'contact'];
 
     function navigateTo(viewName, subTarget = null) {
-      // Hide all views
       views.forEach(v => {
         const el = document.getElementById(`view-${v}`);
         if (el) el.classList.add('hidden');
       });
 
-      // Show target view
       const targetEl = document.getElementById(`view-${viewName}`);
       if (targetEl) {
         targetEl.classList.remove('hidden');
       }
 
-      // Update active nav styling
       document.querySelectorAll('.nav-link').forEach(btn => {
         if (btn.dataset.nav === viewName) {
           btn.classList.remove('text-gray-300');
@@ -2068,7 +1899,6 @@
         }
       });
 
-      // Scroll to top or specific sub-section
       if (viewName === 'services' && subTarget) {
         window.scrollTo({ top: 0, behavior: 'smooth' });
         selectServiceCategory(subTarget);
@@ -2087,14 +1917,15 @@
       menu.classList.toggle('hidden');
     }
 
-    // Gallery Before & After Filter
-    function filterGallery(category) {
+    function filterGallery(category, evt) {
       document.querySelectorAll('.gallery-filter-btn').forEach(btn => {
         btn.classList.remove('bg-kvm-black', 'text-kvm-yellow');
         btn.classList.add('bg-gray-100', 'text-gray-700');
       });
-      event.target.classList.remove('bg-gray-100', 'text-gray-700');
-      event.target.classList.add('bg-kvm-black', 'text-kvm-yellow');
+      if (evt && evt.currentTarget) {
+        evt.currentTarget.classList.remove('bg-gray-100', 'text-gray-700');
+        evt.currentTarget.classList.add('bg-kvm-black', 'text-kvm-yellow');
+      }
 
       document.querySelectorAll('.gallery-item').forEach(item => {
         if (category === 'all' || item.dataset.category === category) {
@@ -2105,7 +1936,6 @@
       });
     }
 
-    // Services Category Filter & Search
     function selectServiceCategory(cat) {
       document.querySelectorAll('.srv-tab').forEach(tab => {
         tab.classList.remove('bg-kvm-yellow', 'text-kvm-black');
@@ -2147,7 +1977,6 @@
       });
     }
 
-    // Smart Quote Pre-fill Helpers
     function quoteForService(serviceName) {
       navigateTo('quote');
       const select = document.getElementById('q-service');
@@ -2176,7 +2005,6 @@
       document.getElementById('q-location').value = `${county}, Ireland`;
     }
 
-    // Photo Upload Preview
     function previewUploadedPhotos(event) {
       const container = document.getElementById('photo-preview-list');
       container.innerHTML = '';
@@ -2193,35 +2021,100 @@
       });
     }
 
-    // Handle Smart Quote Submission
-    function handleQuoteSubmit(e) {
+    async function handleQuoteSubmit(e) {
       e.preventDefault();
-      const name = document.getElementById('q-name').value;
+      const form = e.currentTarget;
+      const submitBtn = document.getElementById('quote-submit-btn');
+      const statusEl = document.getElementById('quote-form-status');
+      const name = document.getElementById('q-name').value.trim();
       const service = document.getElementById('q-service').value;
 
-      document.getElementById('conf-name').innerText = name;
-      document.getElementById('conf-service').innerText = service;
+      const originalBtnHtml = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.classList.add('opacity-70', 'cursor-not-allowed');
+      submitBtn.innerHTML = '<span>Sending Request...</span>';
+      statusEl.classList.add('hidden');
 
-      document.getElementById('quote-form-wrapper').classList.add('hidden');
-      document.getElementById('quote-confirmation').classList.remove('hidden');
-      window.scrollTo({ top: 150, behavior: 'smooth' });
+      try {
+        const formData = new FormData(form);
+        formData.set('_subject', `New Quote Request from ${name || 'Website Visitor'} — KVM Business`);
+
+        const response = await fetch(FORMSPREE_ENDPOINT, {
+          method: 'POST',
+          body: formData,
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (response.ok) {
+          document.getElementById('conf-name').innerText = name;
+          document.getElementById('conf-service').innerText = service;
+          document.getElementById('quote-form-wrapper').classList.add('hidden');
+          document.getElementById('quote-confirmation').classList.remove('hidden');
+          window.scrollTo({ top: 150, behavior: 'smooth' });
+        } else {
+          const data = await response.json().catch(() => ({}));
+          const errMsg = data && Array.isArray(data.errors) && data.errors.length
+            ? data.errors.map(err => err.message).join(', ')
+            : 'Could not send your request. Please try again or email info@kvmbusiness.com.';
+          statusEl.textContent = errMsg;
+          statusEl.className = 'mt-3 text-sm font-semibold text-red-600';
+        }
+      } catch (err) {
+        statusEl.textContent = 'Connection error while sending. Please try again or email info@kvmbusiness.com.';
+        statusEl.className = 'mt-3 text-sm font-semibold text-red-600';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+        submitBtn.innerHTML = originalBtnHtml;
+        lucide.createIcons();
+      }
     }
 
     function resetQuoteForm() {
       document.getElementById('smart-quote-form').reset();
       document.getElementById('photo-preview-list').innerHTML = '';
+      document.getElementById('quote-form-status').classList.add('hidden');
       document.getElementById('quote-confirmation').classList.add('hidden');
       document.getElementById('quote-form-wrapper').classList.remove('hidden');
     }
 
-    // Quick Contact Form
-    function handleQuickContact(e) {
+    async function handleQuickContact(e) {
       e.preventDefault();
-      document.getElementById('quick-contact-msg').classList.remove('hidden');
-      e.target.reset();
+      const form = e.currentTarget;
+      const btn = document.getElementById('contact-submit-btn');
+      const msgEl = document.getElementById('quick-contact-msg');
+      const errEl = document.getElementById('quick-contact-err');
+
+      const originalText = btn.textContent;
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
+      msgEl.classList.add('hidden');
+      errEl.classList.add('hidden');
+
+      try {
+        const formData = new FormData(form);
+        const response = await fetch(FORMSPREE_ENDPOINT, {
+          method: 'POST',
+          body: formData,
+          headers: { 'Accept': 'application/json' }
+        });
+
+        if (response.ok) {
+          msgEl.classList.remove('hidden');
+          form.reset();
+        } else {
+          errEl.textContent = 'Could not send your message. Please try again or email info@kvmbusiness.com.';
+          errEl.classList.remove('hidden');
+        }
+      } catch (err) {
+        errEl.textContent = 'Connection error while sending. Please try again or email info@kvmbusiness.com.';
+        errEl.classList.remove('hidden');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = originalText;
+      }
     }
 
-    // GDPR Modal Controls
     function openPrivacyModal() {
       document.getElementById('privacy-modal').classList.remove('hidden');
     }
