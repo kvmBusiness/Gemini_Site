@@ -796,7 +796,7 @@
               <span>Get a Free Quote</span>
               <i data-lucide="arrow-right" class="w-5 h-5 text-kvm-yellow"></i>
             </button>
-            <a href="https://wa.me/35310000000" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-gray-100 text-kvm-black font-display font-bold px-8 py-4 rounded-xl shadow transition flex items-center justify-center gap-2">
+            <a href="https://wa.me/353833649106" target="_blank" rel="noopener noreferrer" class="bg-white hover:bg-gray-100 text-kvm-black font-display font-bold px-8 py-4 rounded-xl shadow transition flex items-center justify-center gap-2">
               <i data-lucide="message-circle" class="w-5 h-5 text-green-600"></i>
               <span>Message on WhatsApp</span>
             </a>
@@ -1684,10 +1684,11 @@
               </label>
             </div>
 
-            <button type="submit" class="w-full bg-kvm-yellow hover:bg-kvm-yellowHover text-kvm-black font-display font-extrabold text-base py-4 rounded-xl shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2">
+            <button type="submit" id="quote-submit-btn" class="w-full bg-kvm-yellow hover:bg-kvm-yellowHover text-kvm-black font-display font-extrabold text-base py-4 rounded-xl shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2">
               <span>Submit Quote Request</span>
               <i data-lucide="send" class="w-5 h-5"></i>
             </button>
+              <p id="quote-form-status" class="mt-3 text-sm font-medium hidden" role="status"></p>
           </form>
         </div>
 
@@ -1718,6 +1719,70 @@
 
       </div>
     </section>
+
+      
+    <script>
+  (function () {
+    const FORMSPREE_ENDPOINT = "https://formspree.io/f/YOUR_FORMSPREE_ID";
+    const form = document.getElementById("quote-form");
+    const submitBtn = document.getElementById("quote-submit-btn");
+    const statusEl = document.getElementById("quote-form-status");
+
+    if (!form || !submitBtn || !statusEl) return;
+
+    form.addEventListener("submit", async function (event) {
+      event.preventDefault();
+
+      const originalHtml = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.classList.add("opacity-70", "cursor-not-allowed");
+      submitBtn.innerHTML = '<span>Sending Request...</span>';
+      statusEl.classList.add("hidden");
+
+      try {
+        const formData = new FormData(form);
+
+        // Include a clear subject line for info@kvmbusiness.com
+        if (!formData.has("_subject")) {
+          const customerName = formData.get("name") || formData.get("fullName") || "Website Visitor";
+          formData.append("_subject", `New Quote Request from ${customerName} — KVM Business`);
+        }
+
+        const response = await fetch(FORMSPREE_ENDPOINT, {
+          method: "POST",
+          body: formData,
+          headers: {
+            Accept: "application/json",
+          },
+        });
+
+        if (response.ok) {
+          form.reset();
+          statusEl.textContent = "Thank you. Your quote request has been sent to info@kvmbusiness.com.";
+          statusEl.className = "mt-3 text-sm font-semibold text-emerald-600";
+        } else {
+          const data = await response.json().catch(() => ({}));
+          const errorMessage =
+            data && Array.isArray(data.errors) && data.errors.length > 0
+              ? data.errors.map((e) => e.message).join(", ")
+              : "Could not send your request. Please email info@kvmbusiness.com directly.";
+          statusEl.textContent = errorMessage;
+          statusEl.className = "mt-3 text-sm font-semibold text-red-600";
+        }
+      } catch (err) {
+        statusEl.textContent = "Network error while sending. Please try again or email info@kvmbusiness.com.";
+        statusEl.className = "mt-3 text-sm font-semibold text-red-600";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.classList.remove("opacity-70", "cursor-not-allowed");
+        submitBtn.innerHTML = originalHtml;
+        if (window.lucide && typeof window.lucide.createIcons === "function") {
+          window.lucide.createIcons();
+        }
+      }
+    });
+  })();
+</script>
 
     <!-- =================================================================== -->
     <!-- VIEW 8: CONTACT PAGE -->
