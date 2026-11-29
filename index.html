@@ -1720,35 +1720,73 @@
       </div>
     </section>
 
-      
+      <!--FormsFree function  -->
 <button type="submit" id="quote-submit-btn" class="w-full bg-kvm-yellow hover:bg-kvm-yellowHover text-kvm-black font-display font-extrabold text-base py-4 rounded-xl shadow-lg hover:shadow-xl transition flex items-center justify-center gap-2">
   <span>Submit Quote Request</span>
   <i data-lucide="send" class="w-5 h-5"></i>
 </button>
+<p id="quote-form-status" class="mt-3 text-sm font-medium hidden" role="status"></p>
 
 <script>
   (function () {
+    const FORMSPREE_URL = "https://formspree.io/f/SEU_FORM_ID";
     const form = document.getElementById("quote-form");
-    if (!form) return;
+    const submitBtn = document.getElementById("quote-submit-btn");
+    const statusEl = document.getElementById("quote-form-status");
 
-    form.addEventListener("submit", function (event) {
+    if (!form || !submitBtn || !statusEl) return;
+
+    form.addEventListener("submit", async function (event) {
       event.preventDefault();
-      const data = new FormData(form);
-      const entries = [];
 
-      for (const [key, value] of data.entries()) {
-        const displayVal = value instanceof File ? value.name : String(value).trim();
-        if (displayVal) {
-          entries.push(`${key}: ${displayVal}`);
+      const originalBtnHtml = submitBtn.innerHTML;
+      submitBtn.disabled = true;
+      submitBtn.classList.add("opacity-70", "cursor-not-allowed");
+      submitBtn.innerHTML = "<span>Sending Request...</span>";
+      statusEl.classList.add("hidden");
+
+      try {
+        const formData = new FormData(form);
+
+        if (!formData.has("_subject")) {
+          const clientName = formData.get("Name") || formData.get("name") || formData.get("fullName") || "Website Visitor";
+          formData.append("_subject", `New Quote Request from ${clientName} — KVM Business`);
+        }
+
+        const response = await fetch(FORMSPREE_URL, {
+          method: "POST",
+          body: formData,
+          headers: {
+            Accept: "application/json",
+          },
+        });
+
+        if (response.ok) {
+          form.reset();
+          statusEl.textContent = "Thank you! Your quote request has been sent to info@kvmbusiness.com.";
+          statusEl.className = "mt-3 text-sm font-semibold text-emerald-500";
+        } else {
+          const data = await response.json().catch(() => ({}));
+          const errorText =
+            data && Array.isArray(data.errors) && data.errors.length > 0
+              ? data.errors.map((err) => err.message).join(", ")
+              : "Could not send your request. Please try again or email info@kvmbusiness.com.";
+          statusEl.textContent = errorText;
+          statusEl.className = "mt-3 text-sm font-semibold text-red-500";
+        }
+      } catch (error) {
+        statusEl.textContent = "Connection error while sending. Please try again or contact info@kvmbusiness.com.";
+        statusEl.className = "mt-3 text-sm font-semibold text-red-500";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.classList.remove("opacity-70", "cursor-not-allowed");
+        submitBtn.innerHTML = originalBtnHtml;
+        if (window.lucide && typeof window.lucide.createIcons === "function") {
+          window.lucide.createIcons();
         }
       }
-
-      const subject = encodeURIComponent("Quote Request — KVM Business");
-      const body = encodeURIComponent(entries.join("\n"));
-      window.location.href = `mailto:info@kvmbusiness.com?subject=${subject}&body=${body}`;
     });
   })();
-  
 </script>
 
     <!-- =================================================================== -->
